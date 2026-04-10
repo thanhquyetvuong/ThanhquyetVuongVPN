@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Đăng Ký</title>
+    <style>
+        /* Xóa bỏ mọi khoảng trống thừa của trình duyệt */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden; /* Ngăn chặn thanh cuộn kép không mong muốn */
+            background-color: #ffffff;
+        }
+
+        /* Thiết lập khung hiển thị tràn màn hình */
+        #content-frame {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <iframe 
+        id="content-frame" 
+        src="https://ktm001.club/api/v1/client/subscribe?token=c0cf5664001f5141ed047930f0938384"
+        title="Content"
+        allowfullscreen>
+        <p>Trình duyệt của bạn không hỗ trợ hiển thị nội dung này. 
+           <a href="https://ktm001.club/api/v1/client/subscribe?token=c0cf5664001f5141ed047930f0938384">Nhấn vào đây để xem trực tiếp</a>.
+        </p>
+    </iframe>
+
+</body>
+</html>
